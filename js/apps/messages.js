@@ -1,0 +1,2 @@
+import {chats} from "../data.js";
+export function renderMessages(){return `<section class="screen"><div class="screen-head"><h1>메시지</h1><button class="icon-btn">square_pencil</button></div><input class="input" placeholder="검색"><div class="card">${chats.map((c,i)=>`<div class="row" data-open-chat="${i}"><div class="avatar">${c.name[0]}</div><div class="grow"><b>${c.name}</b><small>${c.preview}</small></div><small>${c.time}</small></div>`).join("")}</div><div id="message-thread"></div></section>`}
